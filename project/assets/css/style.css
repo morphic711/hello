@@ -6,3 +6,12 @@ img { max-width: 240px; height: auto; display: block; margin: 1rem 0; }
 main > section { margin: 1.25rem 0; }
 a { text-decoration: underline; }
 a:hover, a:focus { text-decoration: none; }
+h1 {
+  color: teal;
+  text-align: center;
+}
+p {
+  color: gray;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
