@@ -84,3 +84,8 @@ main {
   max-width: 900px;
   margin: 2rem auto;
 }
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
