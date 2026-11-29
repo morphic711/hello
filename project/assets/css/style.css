@@ -62,3 +62,18 @@ button {
 button:hover {
   background: #457b9d;
 }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1d3557;
+  color: white;
+  padding: 1rem;
+}
+nav a {
+  color: white;
+  margin-left: 1rem;
+}
+nav a:hover {
+  text-decoration: underline;
+}
